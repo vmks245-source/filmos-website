@@ -10,7 +10,7 @@ const verticals = [
 ];
 
 const company = [
-  { href: "/about", label: "About" },
+  { href: "/work", label: "Our Work" },
   { href: "/contact", label: "Contact" },
   { href: "/production", label: "Our Work" },
 ];
@@ -22,7 +22,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="md:col-span-2">
-            <div className="relative h-10 w-40 mb-5">
+            <div className="relative h-12 w-56 mb-6">
               <Image src="/filmos-logo-dark.png" alt="Filmos" fill className="object-contain object-left" />
             </div>
             <p className="text-sm max-w-xs leading-relaxed mb-5" style={{ color: "var(--muted)" }}>

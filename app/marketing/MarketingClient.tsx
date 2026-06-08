@@ -51,7 +51,7 @@ export default function MarketingClient() {
   return (
     <div style={{ background: "var(--bg)" }}>
       {/* Hero */}
-      <section className="pt-32 pb-20 px-6 relative overflow-hidden"
+      <section className="pt-40 pb-28 px-8 relative overflow-hidden"
         style={{ background: "radial-gradient(ellipse 70% 50% at 50% 0%, rgba(23,86,204,0.06), transparent), var(--bg)" }}>
         <div className="max-w-4xl mx-auto text-center">
           <Reveal>
@@ -75,10 +75,10 @@ export default function MarketingClient() {
       </section>
 
       {/* Services */}
-      <section className="py-24 px-6">
+      <section className="py-32 px-8">
         <div className="max-w-6xl mx-auto">
           <Reveal>
-            <div className="text-center mb-16">
+            <div className="text-center mb-20">
               <p className="text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: "#4A9BFF" }}>Services</p>
               <h2 className="text-3xl md:text-4xl font-black uppercase tracking-tight">What We Offer</h2>
             </div>
@@ -101,7 +101,7 @@ export default function MarketingClient() {
       </section>
 
       {/* Industries */}
-      <section className="py-20 px-6" style={{ background: "var(--surface)", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
+      <section className="py-24 px-8" style={{ background: "var(--surface)", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="text-center mb-12">
@@ -127,10 +127,10 @@ export default function MarketingClient() {
       </section>
 
       {/* Process */}
-      <section className="py-24 px-6">
+      <section className="py-32 px-8">
         <div className="max-w-5xl mx-auto">
           <Reveal>
-            <div className="text-center mb-16">
+            <div className="text-center mb-20">
               <p className="text-xs font-semibold uppercase tracking-widest mb-3" style={{ color: "#4A9BFF" }}>Process</p>
               <h2 className="text-3xl md:text-4xl font-black uppercase tracking-tight">How We Engage</h2>
             </div>
@@ -158,7 +158,7 @@ export default function MarketingClient() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 px-6">
+      <section className="py-24 px-8">
         <div className="max-w-2xl mx-auto text-center">
           <Reveal>
             <div className="p-10 rounded-3xl"

@@ -53,7 +53,7 @@ export default function ContactClient() {
   return (
     <div style={{ background: "var(--bg)" }}>
       {/* Hero */}
-      <section className="pt-32 pb-20 px-6 relative overflow-hidden"
+      <section className="pt-40 pb-28 px-8 relative overflow-hidden"
         style={{ background: "radial-gradient(ellipse 70% 50% at 50% 0%, rgba(23,86,204,0.06), transparent), var(--bg)" }}>
         <div className="max-w-3xl mx-auto text-center">
           <Reveal>
@@ -72,7 +72,7 @@ export default function ContactClient() {
       </section>
 
       {/* Content */}
-      <section className="py-20 px-6">
+      <section className="py-24 px-8">
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-12">
           {/* Info */}
           <Reveal className="md:col-span-2">

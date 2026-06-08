@@ -7,7 +7,6 @@ import { Menu, X } from "lucide-react";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
   { href: "/work", label: "Work" },
   { href: "/production", label: "Production" },
   { href: "/network", label: "Network" },
@@ -42,7 +41,7 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
         {/* Logo */}
         <Link href="/" className="flex items-center group">
-          <div className="relative h-9 w-36 flex items-center">
+          <div className="relative h-11 w-52 flex items-center">
             <Image
               src="/filmos-logo-dark.png"
               alt="Filmos"
