@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://filmos.in";
-  const routes = ["/", "/about", "/production", "/network", "/products", "/marketing", "/contact"];
+  const routes = ["/", "/about", "/work", "/production", "/network", "/products", "/marketing", "/contact"];
   return routes.map((route) => ({
     url: `${base}${route}`,
     lastModified: new Date(),
